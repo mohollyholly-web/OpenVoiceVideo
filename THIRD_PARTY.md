@@ -1,0 +1,3 @@
+# Third-party notices
+
+No model checkpoints, third-party recordings, fonts, or music are distributed here. Runtime dependencies are installed from their upstream sources. Review their licenses at the selected versions, including MLX-Audio, MLX, Qwen3-TTS checkpoint, Pillow, NumPy, SciPy, SoundFile, FFmpeg and imageio-ffmpeg. The MIT proposal applies only to original repository code and documentation. FFmpeg licensing depends on the build configuration. Commons music may require attribution or additional review; retain the per-track `music-credit.json`. No permission is implied for third-party likeness or voice.

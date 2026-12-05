@@ -1,0 +1,9 @@
+Segment 1
+Segment 2
+Segment 3
+Created [TEMP]/dry/video.mp4 duration 3.5 seconds. Review playback and music rights before publishing.
+Segment 1
+Segment 2
+Segment 3
+Created [TEMP]/mixed/video.mp4 duration 3.5 seconds. Review playback and music rights before publishing.
+PASS: license fixture, no-music render, local-music mix, 1080x1920 streams, captions and duration.

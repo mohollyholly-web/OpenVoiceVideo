@@ -1,0 +1,6 @@
+# First GitHub publication / 首次发布
+
+1. Review all files and the privacy/rights decisions. Confirm proposed MIT license and attribution. The original private voice, reference transcript, raw chat and private video are deliberately excluded; the sanitized technical record is included. Do not use `git add` outside the extracted project directory.
+2. On the author's Mac, install GitHub CLI if absent (`brew install gh`), then `gh auth login` and `gh auth status`. GitHub login is completed by the account owner; never paste tokens into chat.
+3. From the extracted OpenVoiceVideo directory: `git init -b main`, `git add .`, `git status --short`, and `git diff --cached --stat`. Check author identity with `git config user.name` and `git config user.email`. Use a GitHub-provided noreply email if appropriate. Then `git commit -m 'Initial alpha: local video skill and development journal'`.
+4. After reviewing, `gh repo create OpenVoiceVideo --public --source=. --remote=origin --push`. If the name already exists, use a different name or intentionally connect to the existing repo; never force-push. Verify by opening the returned repo URL. Label the first version alpha, not stable, until target-machine validation.
